@@ -36,6 +36,52 @@ dist/
 nbdist/
 .nb-gradle/
 
+### VSCode ###
+.vscode/
+*.code-workspace
+
+######################################################################
+# Node.js / Vue.js
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vue.js build output
+ruoyi-ui/dist/
+ruoyi-ui/.temp/
+ruoyi-ui/.cache/
+
+# Local env files
+.env.local
+.env.*.local
+
+######################################################################
+# OS
+
+### Windows ###
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+
+### Linux ###
+*~
+
+######################################################################
+# Docker
+
+# Docker volumes data (keep docker-compose.yml)
+mysql-data/
+redis-data/
+minio-data/
+
 ######################################################################
 # Others
 *.log

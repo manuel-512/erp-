@@ -1,7 +1,7 @@
 {
-  "name": "ruoyi",
+  "name": "qichuyun",
   "version": "3.9.1",
-  "description": "若依管理系统",
+  "description": "起初云-你的好伙伴",
   "author": "若依",
   "license": "MIT",
   "scripts": {
